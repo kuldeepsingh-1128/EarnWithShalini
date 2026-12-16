@@ -1,0 +1,15 @@
+{
+  "name": "earn-with-shalini-supabase",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Supabase admin provisioning and development seed scripts for Earn With Shalini",
+  "scripts": {
+    "seed:admin": "node scripts/seedAdmin.mjs",
+    "seed:dev": "node scripts/seedDevData.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.103.3",
+    "dotenv": "16.4.7"
+  }
+}

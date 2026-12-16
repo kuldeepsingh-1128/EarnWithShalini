@@ -1,0 +1,13 @@
+{
+  "name": "earn-with-shalini",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Earn With Shalini - Full-stack personal branding and educational learning platform powered by React, Vite, Tailwind CSS, and Supabase",
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "preview": "npm --prefix frontend run preview",
+    "seed:admin": "npm --prefix supabase run seed:admin",
+    "seed:dev": "npm --prefix supabase run seed:dev"
+  }
+}
